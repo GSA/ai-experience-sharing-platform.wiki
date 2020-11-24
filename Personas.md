@@ -16,6 +16,7 @@ Manages all aspects of AIP, including:
 
 ### [[Authenticated User|Permissions#authenticated]]
 * Learns about AI use cases in the government.
+* Learns about AI BoK
 
 ### [[Public User|Permissions#public-anonymous]]
 * Learns about AI BoK
