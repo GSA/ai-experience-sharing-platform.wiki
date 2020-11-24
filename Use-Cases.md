@@ -3,8 +3,7 @@ How [[Personas]] use the system, AIP. See [[Permissions]] for more information.
 Government staff and representatives with .gov or .mil accounts can sign up for a AIP account and login. AIP accounts are not available for public users.
 
 ## General User with Account
-* A .gov or .mil employee for an Organization existing in Touchpoints can create an Account
-* User with a Touchpoints Account can login
+* User with a AIP Account can login
 
 ## System Administrator
 * System Administrator can manage (CRUD) Organizations
