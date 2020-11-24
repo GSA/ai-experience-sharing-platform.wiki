@@ -33,27 +33,106 @@
 ## Editorial Permissions
 
 ### Author
-* api-menu
-  * create - when user is the creator
-  * read - when user is the creator
-  * update - when user is the creator
-  * delete - when user is the creator
-* api-page
-  * create - when user is the creator
-  * read - when user is the creator
-  * update - when user is the creator
-  * delete - when user is the creator
-* api-usecase
-  * create - when user is the creator
-  * read - when user is the creator
-  * update - when user is the creator
-  * delete - when user is the creator
-* api-settings
-  * create - when user is the creator
-  * read - when user is the creator
-  * update - when user is the creator
-  * delete - when user is the creator
+* Content Types
+  * api-menu
+    * create - when user is the creator
+    * read - when user is the creator
+    * update - when user is the creator
+    * delete - when user is the creator
+  * api-page
+    * create - when user is the creator
+    * read - when user is the creator
+    * update - when user is the creator
+    * delete - when user is the creator
+  * api-usecase
+    * create - when user is the creator
+    * read - when user is the creator
+    * update - when user is the creator
+    * delete - when user is the creator
+  * api-settings
+    * create - when user is the creator
+    * read - when user is the creator
+    * update - when user is the creator
+    * delete - when user is the creator
+* Plugins
+  * Upload
+    * View - when user is the creator
+    * Create
+    * Update - when user is the creator
+    * Download
+    * Copy Link
+
 ### Editor
+* Content Types
+  * api-menu
+    * create
+    * read
+    * update
+    * delete
+  * api-page
+    * create
+    * read
+    * update
+    * delete
+  * api-usecase
+    * create
+    * read
+    * update
+    * delete
+  * api-settings
+    * create
+    * read
+    * update
+    * delete
+* Plugins
+  * Upload
+    * View
+    * Create
+    * Update
+    * Download
+    * Copy Link
 
 ### Super Admin
-
+* Content Types
+  * api-menu
+    * create
+    * read
+    * update
+    * delete
+  * api-page
+    * create
+    * read
+    * update
+    * delete
+  * api-usecase
+    * create
+    * read
+    * update
+    * delete
+  * api-settings
+    * create
+    * read
+    * update
+    * delete
+* Plugins
+  * Upload
+    * View
+    * Create
+    * Update
+    * Download
+    * Copy Link
+  * Content-Type Builder
+    * all
+  * Content Manager
+    * all
+  * User Permissions
+    * all
+* Settings
+  * Media Library
+    * all
+  * Plugins and Marketplace
+    * all
+  * Webhooks
+    * all
+  * Users and Roles
+    * all
