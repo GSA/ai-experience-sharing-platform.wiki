@@ -20,6 +20,7 @@ Document Prepared by
 |----------------|------------|-----------------|-----------------------------|
 | 1.0            | 2020-11-24 | Initial Version | Taylor Zajicek              |
 
+
 ---
 
 ## Table of Contents
@@ -102,14 +103,20 @@ No client communication was needed; all pertinent information was gathered inter
 
 Table 3.1.1 lists the mission/business processes dependent upon AIP for support.
 
+
+
 ###### Table 3.1.1 Mission/Business Process Description
 
+
+
+
 | Mission/Business Process                       | Description                                                                 |
-|------------------------------------------------+-----------------------------------------------------------------------------|
+|------------------------------------------------|-----------------------------------------------------------------------------|
 | Public users can view the AI Body of Knowledge | Public users can view the AI Body of Knowledge                              |
 | Authenticated users can view AI Use Cases      | **Primary use of AIP.** Authenticated users can view AI Use Cases and media |
 | Content Authors can edit their own content     | Content Authors can edit their own content                                  |
 | Content Editors can edit all content           | Content Editors can edit all content                                        |
+
 
 ## 3.2 Identify Outage Impacts and Estimated Downtime
 
@@ -120,19 +127,21 @@ Impact categories should be created and values assigned to these categories in o
 
 The following impact categories represent important areas for consideration in the event of a disruption or impact.
 
+
 | Impact Category                                | Severe | Moderate | Minimal |
-|------------------------------------------------+--------+----------+---------|
+|------------------------------------------------|--------|----------|---------|
 | Public users can view the AI Body of Knowledge |        |          | x       |
 | Authenticated users can view AI Use Cases      |        | x        |         |
 | Content Authors can edit their own content     |        | x        |         |
 | Content Editors can edit all content           |        | x        |         |
+
 
 The table below summarizes the impact on each mission/business process if AIP were unavailable, based on the following criteria:
 
 ##### Table 3.2.2 Mission/Business Impact Category
 
 | Mission/Business Process                       | User Satisfaction | Policy Compliance | Reputational Impact | Impact   |
-|------------------------------------------------+-------------------+-------------------+---------------------+----------|
+|------------------------------------------------|-------------------|-------------------|---------------------|----------|
 | Public users can view the AI Body of Knowledge | Minimal           | Minimal (TODO)    | Moderate            | Moderate |
 | Authenticated users can view AI Use Cases      | Minimal           | Minimal (TODO)    | Moderate            | Moderate |
 | Content Authors can edit their own content     | Minimal           | Minimal (TODO)    | Moderate            | Moderate |
@@ -151,7 +160,7 @@ The table below identifies the MTD, RTO, and RPO (as applicable) for the organiz
 ##### 3.3.1 Table - Estimated Downtime
 
 | Mission/Business Process                       | MTD      | RTO      | RPO      |
-|------------------------------------------------+----------+----------+----------|
+|------------------------------------------------|----------|----------|----------|
 | Public users can view the AI Body of Knowledge | 48 hours | 24 hours | 24 hours |
 | Authenticated users can view AI Use Cases      | 48 hours | 24 hours | 24 hours |
 | Content Authors can edit their own content     | 48 hours | 24 hours | 24 hours |
