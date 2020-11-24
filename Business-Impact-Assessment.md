@@ -90,7 +90,7 @@ AIP’s architecture is represented as follows:
 
 ## 2.1 AIP System Architecture Diagram
 
-![]() TODO
+![AIP System Architecture Diagram](./assets/2020-11-24_1448.png) TODO
 
 # 3. BIA Data Collection
 
