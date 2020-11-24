@@ -5,19 +5,19 @@ A Persona represents a general category of user, based on the user's behaviors a
 ***
 ## List of Personas
 
-### System Administrator
+### [[System Administrator|Permissions#super-admin]]
 Manages all aspects of AIP, including:
 * User
   * Inactive Users
 * Content
 
-### Content Editor
+### [[Content Editor|Permissions#editor]]
 * Content
 
-### Authenticated User
+### [[Authenticated User|Permissions#authenticated]]
 * Learns about AI use cases in the government.
 
-### Public User
+### [[Public User|Permissions#public-anonymous]]
 * Learns about AI BoK
 
 ***
