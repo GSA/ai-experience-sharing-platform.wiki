@@ -6,5 +6,5 @@ This page is to document and reference those procedures and artifacts.
 ## Artifacts
 
 * [AIP LATO SSP (November 2020)]() TODO
-* [Privacy Impact Assessment]() TODO (PIA) as referenced [here](https://www.gsa.gov/reference/gsa-privacy-program/privacy-impact-assessments-pia)
+* [Privacy Impact Assessment]() TODO (PIA) as referenced [here](https://www.gsa.gov/reference/gsa-privacy-program/privacy-impact-assessments-pia) - **This might not be needed.**
 * [AIP Information System Contingency Plan (ISCP)]() TODO
