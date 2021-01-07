@@ -22,4 +22,5 @@
 
 # Daily
 
-* 
+# Event Based
+* [ ] PMO member leaves - Rotate secrets 
