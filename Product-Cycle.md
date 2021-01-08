@@ -7,8 +7,8 @@ These common product design artifacts can be made into _living artifacts_ by ens
 and reflect the evolution of thought, design, and system architecture related to Touchpoints.
 
 * [Personas](PERSONAS)
-* [Use Cases](https://github.com/GSA/ai-experience-sharing-platform/blob/master/docs/USE_CASES.md)
-* Concept Inventory -> Concept Model -> [Data Model](https://github.com/GSA/ai-experience-sharing-platform/blob/master/docs/DATA_MODEL.md)
+* [Use Cases](USE-CASES)
+* Concept Inventory -> Concept Model -> [Data Model](DATA_MODEL)
 * Wireframes, sketches, user flows
 * Screen designs
 * [Working, tested software](https://strapi-api-host-dev.app.cloud.gov/)
