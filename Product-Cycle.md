@@ -6,7 +6,7 @@ Software projects invariably work through the following steps to greater-or-less
 These common product design artifacts can be made into _living artifacts_ by ensuring they stay up-to-date
 and reflect the evolution of thought, design, and system architecture related to Touchpoints.
 
-* [Personas](https://github.com/GSA/ai-experience-sharing-platform/blob/master/docs/PERSONAS.md)
+* [Personas](PERSONAS)
 * [Use Cases](https://github.com/GSA/ai-experience-sharing-platform/blob/master/docs/USE_CASES.md)
 * Concept Inventory -> Concept Model -> [Data Model](https://github.com/GSA/ai-experience-sharing-platform/blob/master/docs/DATA_MODEL.md)
 * Wireframes, sketches, user flows
