@@ -6,6 +6,7 @@
 * The AI Platform PMO reviews the list of auditable application events at least annually during the SSP review process.   If the log 
 criteria needs to change, the PMO will communicate that information to the development vendor to implement any modifications.
 * Update the contingency plan and PMO have completed contingency training.
+* Test backups
 
 # Quarterly
 
