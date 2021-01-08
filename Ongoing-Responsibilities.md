@@ -7,6 +7,7 @@
 # Quarterly
 
 *  Operating system and web application vulnerability assessment results are provided to the ISSO monthly, and are tracked by the TP ISSO in the TP POA&M, which is submitted at least quarterly to the GSA OCISO. [RA-5 Part e]() TODO
+* The AI Platform PMO reviews the content on the public pages on a quarterly basis and removes information that is incorrect or outdated (such as a broken link). If any information is discovered that has been inappropriately posted, the AI Platform PMO will immediately remove the information.
 
 # Monthly
 
