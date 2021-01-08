@@ -13,7 +13,7 @@
 # Monthly
 
 * Review all system warnings and notifications, including, but not limited to: Cloud.gov, New Relic.
- * [Record review results](https://docs.google.com/spreadsheets/d/1hNQaHrlarZOhh9n1uafvMFnJr5I1mH4Cy7fGGwgarMw/edit#gid=0). (login required 🔐)
+  * [Record review results](https://docs.google.com/spreadsheets/d/1hNQaHrlarZOhh9n1uafvMFnJr5I1mH4Cy7fGGwgarMw/edit#gid=0). (login required 🔐)
 * [ ] Review Google Analytics web traffic and usage
 
 # Weekly
