@@ -1,0 +1,1 @@
+The data model maps to Strapi's content types. You can find the definition for each content type at https://github.com/GSA/ai-experience-sharing-platform/tree/main/cms/api content-type-name/models/model-name.settings.js
