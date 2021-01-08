@@ -8,7 +8,7 @@ and reflect the evolution of thought, design, and system architecture related to
 
 * [Personas](PERSONAS)
 * [Use Cases](USE-CASES)
-* Concept Inventory -> Concept Model -> [Data Model](DATA_MODEL)
+* Concept Inventory -> Concept Model -> [Data Model](DATA-MODEL)
 * Wireframes, sketches, user flows
 * Screen designs
 * [Working, tested software](https://strapi-api-host-dev.app.cloud.gov/)
