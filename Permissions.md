@@ -17,6 +17,16 @@
   * find
 * api-settings
   * find
+* api-usecase-settings
+  * find
+* api-search-suggestion
+  * count
+  * findone
+  * find
+* api-bok
+  * count
+  * findone
+  * find 
 
 ### Public (Anonymous)
 * api-menu
@@ -24,6 +34,10 @@
   * findone
   * find
 * api-page
+  * count
+  * findone
+  * find
+* api-bok
   * count
   * findone
   * find
@@ -54,6 +68,22 @@
     * read - when user is the creator
     * update - when user is the creator
     * delete - when user is the creator
+  * api-usecase-settings
+    * create - when user is the creator
+    * read - when user is the creator
+    * update - when user is the creator
+    * delete - when user is the creator
+  * api-search-suggestion
+    * create - when user is the creator
+    * read - when user is the creator
+    * update - when user is the creator
+    * delete - when user is the creator
+  * api-bok
+    * create - when user is the creator
+    * read - when user is the creator
+    * update - when user is the creator
+    * delete - when user is the creator
+
 * Plugins
   * Upload
     * View - when user is the creator
@@ -80,6 +110,21 @@
     * update
     * delete
   * api-settings
+    * create
+    * read
+    * update
+    * delete
+  * api-usecase-settings
+    * create
+    * read
+    * update
+    * delete
+  * api-search-suggestion
+    * create
+    * read
+    * update
+    * delete
+  * api-bok
     * create
     * read
     * update
