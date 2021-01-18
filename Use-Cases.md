@@ -12,13 +12,13 @@ Government staff and representatives with .gov or .mil accounts can sign up for 
 * System Administrator can perform all the functions of a Webmaster, Content Editor, Author, Authenticated User, and Public User
 
 ## Content Editor
-* Content Editor can CRUD for all content types including api-menu, api-page, api-usecase, api-settings, and media
+* Content Editor can CRUD for all content types including api-menu, api-page, api-usecase, api-settings, api-bok, api-search-suggestion, api-usecase-settings, and media
 
 ## Author
-* Author can CRUD for their own content in all content types including api-menu, api-page, api-usecase, api-settings, and media
+* Author can CRUD for their own content in all content types including api-menu, api-page, api-usecase, api-settings, api-bok, api-search-suggestion, api-usecase-settings, and media
 
 ## Authenticated User
-* Authenticated User can view all content types including api-menu, api-page, api-usecase, api-settings, and media
+* Authenticated User can view all content types including api-menu, api-page, api-usecase, api-settings, api-bok, api-search-suggestion, api-usecase-settings, and media
 
 ## Public User
-* Public User can view some content types including api-menu, api-page, api-settings, and media
+* Public User can view some content types including api-menu, api-page, api-settings, api-bok and media
