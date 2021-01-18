@@ -159,6 +159,21 @@
     * read
     * update
     * delete
+  * api-usecase-settings
+    * create
+    * read
+    * update
+    * delete
+  * api-search-suggestion
+    * create
+    * read
+    * update
+    * delete
+  * api-bok
+    * create
+    * read
+    * update
+    * delete
 * Plugins
   * Upload
     * View
