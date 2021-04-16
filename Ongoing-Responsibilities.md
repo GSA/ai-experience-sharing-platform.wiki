@@ -30,3 +30,4 @@ criteria needs to change, the PMO will communicate that information to the devel
 
 # Event Based
 * [ ] PMO member leaves - Rotate secrets 
+* [ ] New developer joins - Subscribe to ai-experience-sharing-platform github repo's notifications.
