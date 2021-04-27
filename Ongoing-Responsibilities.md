@@ -31,3 +31,5 @@ criteria needs to change, the PMO will communicate that information to the devel
 # Event Based
 * [ ] PMO member leaves - Rotate secrets 
 * [ ] New developer joins - Subscribe to ai-experience-sharing-platform github repo's notifications.
+* [ ] New developer joins - Edit monitoring repo to receive downtime alerts. https://github.com/GSA/ai-experience-sharing-upptime/blob/master/.upptimerc.yml
+* [ ] Dependabot alert - Review alert, create a story to track, fix alert within 14 days.
