@@ -32,7 +32,6 @@
 | Version Number |       Date | Description       | Authors        |
 |----------------|------------|-------------------|----------------|
 |            1.0 | 2020-11-24 | Initial Version   | Taylor Zajicek |
-|----------------|------------|-------------------|----------------|
 |            1.1 | 2021-05-11 | Rename AIP to AIS | Taylor Zajicek |
 
 
