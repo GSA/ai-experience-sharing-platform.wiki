@@ -5,6 +5,5 @@ This page is to document and reference those procedures and artifacts.
 
 ## Artifacts
 
-* [AIS LATO SSP (November 2020)]() TODO
-* [Privacy Impact Assessment]() TODO (PIA) as referenced [here](https://www.gsa.gov/reference/gsa-privacy-program/privacy-impact-assessments-pia) - **This might not be needed depending on the PTA.**
-* [AIS Information System Contingency Plan (ISCP)]() TODO
+* [AIS LATO SSP (February 2021)](https://docs.google.com/document/d/11A2qgMz6qn11dd_NIR0tPoDkF0AYSJDD/edit#) 🔒 
+* [AIS Information System Contingency Plan (ISCP)](https://docs.google.com/document/d/13ZeAk5OZ6fm7-aKVeGx1aMDCIJbJCQru/edit) 🔒 
