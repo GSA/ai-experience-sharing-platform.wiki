@@ -84,15 +84,15 @@ It also may be used to support the development of other contingency plans associ
 
 # 2. System Description
 
-AIS is a content management system designed and created to support TODO.
-AIS is managed and operated by the TODO.
-The current version of the AIS application is live at TODO.
+AIS is a content management system designed and created to support TTS AI CoP members.
+AIS is managed and operated by the AI CoE.
+The current version of the AIS application is live at https://strapi-api-host-prod.app.cloud.gov/.
 
 AIS’s architecture is represented as follows:
 
 ## 2.1 AIS System Architecture Diagram
 
-![AIS System Architecture Diagram](./assets/2020-11-24_1448.png) TODO
+![AIS System Architecture Diagram](./assets/2020-11-24_1448.png)
 
 # 3. BIA Data Collection
 
@@ -176,7 +176,7 @@ The following table identifies the resources that compose AIS including hardware
 
 ###### 3.4.1 Table - System Resource Requirements
 
-Reference the [Table 10-2 Software Assets]() TODO in the AIS LATO SSP.
+Reference the [Table 10-2 Software Assets](https://docs.google.com/document/d/11A2qgMz6qn11dd_NIR0tPoDkF0AYSJDD/edit#) 🔒  in the AIS LATO SSP.
 
 A complete list of plugins, extensions, and third party libraries 
 can be reviewed under the AIS repository on Github: https://github.com/gsa/ai-experience-sharing-platform   
