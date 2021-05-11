@@ -79,7 +79,7 @@ The BIA is composed of the following three steps:
 1. **Identify resource requirements.** Realistic recovery efforts require a thorough evaluation of the resources required to resume mission/business processes and related interdependencies as quickly as possible. Examples of resources that should be identified include facilities, personnel, equipment, software, data files, system components, and vital records.
 1. **Identify recovery priorities for system resources.** Based upon the results from the previous activities, system resources can more clearly be linked to critical mission/business processes. Priority levels can be established for sequencing recovery activities and resources.
 
-This document is used to build the AIS [Information Security Contingency Plan (ISCP)](TODO) and is included as a key component of the ISCP.
+This document is used to build the AIS [Information Security Contingency Plan (ISCP)](https://docs.google.com/document/d/11A2qgMz6qn11dd_NIR0tPoDkF0AYSJDD/edit#) 🔒  and is included as a key component of the ISCP.
 It also may be used to support the development of other contingency plans associated with the system, including, but not limited to, a Disaster Recovery Plan or Incident Response Plan.
 
 # 2. System Description
