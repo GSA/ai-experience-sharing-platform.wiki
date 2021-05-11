@@ -21,8 +21,7 @@ criteria needs to change, the PMO will communicate that information to the devel
 
 # Weekly
 
-* [ ] Update Data Portfolio [program statistics]() reports
-* [ ] Review New Relic reports
+* [ ] Review Cloud.gov ELK stack reports
 * [ ] Review CodeQL reports
 * [ ] Respond to ISSO-initiated ongoing Nessus and NetSparker scans in the [AIS Scan Review Log](https://drive.google.com/drive/folders/14fJPTfqNOU39aXsz_uCUggfyqtoiVcpA) 🔒 
 
