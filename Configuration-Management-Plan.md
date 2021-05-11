@@ -3,7 +3,7 @@
   <br>
   Technology Transformation Services
   <br>
-  AI Experience Platform
+  TTS AI Site
 </h2>
 
 
@@ -42,11 +42,11 @@ The CM activities should continue throughout the life of the delivered end-produ
 
 # 1.0 Introduction
 
-AIP is a government wide service provided by the TODO Office of Products and Programs, of the General Services Administration. 
+AIS is a government wide service provided by the TODO Office of Products and Programs, of the General Services Administration. 
 The core service is run on Cloud.gov. 
-AIP PMO uses Agile development methodologies, and this configuration management plan outlines the manner in which the team establishes and maintains consistency and reliability of the system’s performance and its functional attributes as they relate to requirements, design, and operational maintenance throughout the systems lifecycle. 
+AIS PMO uses Agile development methodologies, and this configuration management plan outlines the manner in which the team establishes and maintains consistency and reliability of the system’s performance and its functional attributes as they relate to requirements, design, and operational maintenance throughout the systems lifecycle. 
 
-This CM Plan documents AIP development processes, configuration management policies and practices, roles and responsibilities, and the tools used to support these workflows.
+This CM Plan documents AIS development processes, configuration management policies and practices, roles and responsibilities, and the tools used to support these workflows.
 
 # 2.0 Configuration Management (CM) Roles and Responsibilities
 
@@ -56,13 +56,13 @@ This CM Plan documents AIP development processes, configuration management polic
 
 # 3.0 CM Items
 
-The entire AIP system should be under configuration management throughout the Software Development Lifecycle (SDLC): 
+The entire AIS system should be under configuration management throughout the Software Development Lifecycle (SDLC): 
 
-* AIP related custom applications 
+* AIS related custom applications 
 * The Cloud.gov infrastructure for infrastructure related changes
 * Connections to relevant components managed by GSA IT and Cloud.gov, such as Nessus vulnerability scanners, Firewalls, DNS, OS logging, etc. 
 
-Specifically, the Configuration Items identified for AIP are identified in Table 10-2 of [Section 10.2 of the AIP LATO SSP]() TODO.
+Specifically, the Configuration Items identified for AIS are identified in Table 10-2 of [Section 10.2 of the AIS LATO SSP]() TODO.
 
 This CM Plan describes policies and practices for common source control, build automation, automated migration and deployment, test automation, and continuous integration. The workflow for change scoping, requests, testing/approvals, and deployment is described. This is also described in the [SSP in Section 13.4 Configuration Management]().
 
@@ -76,11 +76,11 @@ As an agile team, all development cycles are incremental, there is no final push
 To ensure continuity and reduce the risk of loss of work, all developers check their code in to GitHub as Pull Requests. 
 As such, the entirety of the codebase is discoverable at any time and all changes are tracked on a change by change basis. 
 All code is versioned via Git, including application code, tests, builds, and deployment automations. 
-Continuous Integration is performed by CircleCI and all Pull Requests are reviewed under an enforced peer review process requiring a AIP PMO or Developer’s approval before adoption into the code base.
+Continuous Integration is performed by CircleCI and all Pull Requests are reviewed under an enforced peer review process requiring a AIS PMO or Developer’s approval before adoption into the code base.
 
 ## 4.2 Build Automation
 
-None of the servers in the production or staging environments are created by the AIP PMO. 
+None of the servers in the production or staging environments are created by the AIS PMO. 
 All physical hardware and networking is managed by Cloud.gov and/or GSA IT SecOps. 
 Configuration management for these static assets/inventories of hosts is accomplished through the use of Cloud Foundry manifest file and Cloud.gov terraform configurations maintained in a GSA controlled [GitHub repository](https://github.com/gsa/ai-experience-sharing-platform).
 
@@ -90,7 +90,7 @@ we are able to provision and audit the (re-)deployment to servers during routine
 # 4.3 Test Automation
 
 The application provisioning code is run through automated testing using Jest in [Github Actions](https://github.com/features/actions). 
-All tests must pass before code can advance in the development lifecycle (using the develop branch at https://github.com/gsa/ai-experience-sharing-platform which is then automatically deployed TODO to the staging environment. Staging features are verified by the AIP PMO.
+All tests must pass before code can advance in the development lifecycle (using the develop branch at https://github.com/gsa/ai-experience-sharing-platform which is then automatically deployed TODO to the staging environment. Staging features are verified by the AIS PMO.
 Next, code is merged to the `main` branch and automatically deployed to the Demo environment.
 Then, code is merged to the `main` branch and automatically deployed to the Production environment.
 Code changes may include new features, security fixes, or improvements on existing features, and tests are written as needed for new features in the code or bugs (regression tests).
@@ -106,17 +106,17 @@ the affected control response is updated, and the ISSO and ISSM are alerted to t
 
 # 5.0 Configuration Management Tools
 
-AIP uses GitHub to manage the product life cycle.  
+AIS uses GitHub to manage the product life cycle.  
 This section identifies these tools and their purpose:
-* Git and GitHub – Uses Git to control versions of AIP code. GSA has an organizational account on GitHub, which stores all code repositories for AIP applications. Git and GitHub track code changes at the commit level. Code branches for work in progress are synced to Github at least daily to minimize the risk for lost work.
+* Git and GitHub – Uses Git to control versions of AIS code. GSA has an organizational account on GitHub, which stores all code repositories for AIS applications. Git and GitHub track code changes at the commit level. Code branches for work in progress are synced to Github at least daily to minimize the risk for lost work.
 
 # 6.0 Change Workflow
 
-1. Any change/fix/feature is initiated and discussed, during AIP Sprint Planning which can be tracked here in the [Backlog](https://github.com/GSA/ai-experience-sharing-platform/projects/1). Every change will have agreed on prioritization and acceptance criteria before work is started and referenced when a Pull Request for any item that is submitted for review.
+1. Any change/fix/feature is initiated and discussed, during AIS Sprint Planning which can be tracked here in the [Backlog](https://github.com/GSA/ai-experience-sharing-platform/projects/1). Every change will have agreed on prioritization and acceptance criteria before work is started and referenced when a Pull Request for any item that is submitted for review.
 1. All configuration change requests must be represented in GitHub.
 1. Steps taken from a Pull Request for any change to application within our Production environment consist of the following workflow:
   * A continuous integration (CI) server handles automated tests of the committed changes to application code repositories or remote codebases.
-  * That Pull Request is run in Github Actions to ensure tests pass. If tests pass and a AIP PMO or Developer reviews and approves the Pull Request it can be merged into the `develop` branch.
-  * All changes are deployed from the develop branch to staging environment automatically, and manual testing is performed by the AIP PM.
-  * Proposed changes are then discussed within the AIP PMO, any uptime concerns or timing preferences on deployment to production are communicated.
+  * That Pull Request is run in Github Actions to ensure tests pass. If tests pass and a AIS PMO or Developer reviews and approves the Pull Request it can be merged into the `develop` branch.
+  * All changes are deployed from the develop branch to staging environment automatically, and manual testing is performed by the AIS PM.
+  * Proposed changes are then discussed within the AIS PMO, any uptime concerns or timing preferences on deployment to production are communicated.
   * After inter-team communication occurs, code changes can be applied to production. Then, the system is actively monitored and logs are reviewed briefly to ensure there are no visible issues after deployment. If issues exist, changes can be reverted to previous state.

@@ -1,6 +1,6 @@
 # U.S. General Services Administration
 Technology Transformation Services
-AI Experience Platform
+TTS AI Site
 
 
 Business Impact Analysis
@@ -32,7 +32,7 @@ Document Prepared by
 <br>
 2. System Description
 <br>
-2.1 AIP System Architecture Diagram
+2.1 AIS System Architecture Diagram
 <br>
 3. BIA Data Collection
 <br>
@@ -63,7 +63,7 @@ Document Prepared by
 
 # 1. Overview
 
-This BIA (Business Impact Analysis) is developed as part of the contingency planning process for AIP.  
+This BIA (Business Impact Analysis) is developed as part of the contingency planning process for AIS.  
 
 ## 1.1 Purpose
 
@@ -77,31 +77,31 @@ The BIA is composed of the following three steps:
 1. **Identify resource requirements.** Realistic recovery efforts require a thorough evaluation of the resources required to resume mission/business processes and related interdependencies as quickly as possible. Examples of resources that should be identified include facilities, personnel, equipment, software, data files, system components, and vital records.
 1. **Identify recovery priorities for system resources.** Based upon the results from the previous activities, system resources can more clearly be linked to critical mission/business processes. Priority levels can be established for sequencing recovery activities and resources.
 
-This document is used to build the AIP [Information Security Contingency Plan (ISCP)](TODO) and is included as a key component of the ISCP.
+This document is used to build the AIS [Information Security Contingency Plan (ISCP)](TODO) and is included as a key component of the ISCP.
 It also may be used to support the development of other contingency plans associated with the system, including, but not limited to, a Disaster Recovery Plan or Incident Response Plan.
 
 # 2. System Description
 
-AIP is a content management system designed and created to support TODO.
-AIP is managed and operated by the TODO.
-The current version of the AIP application is live at TODO.
+AIS is a content management system designed and created to support TODO.
+AIS is managed and operated by the TODO.
+The current version of the AIS application is live at TODO.
 
-AIP’s architecture is represented as follows:
+AIS’s architecture is represented as follows:
 
-## 2.1 AIP System Architecture Diagram
+## 2.1 AIS System Architecture Diagram
 
-![AIP System Architecture Diagram](./assets/2020-11-24_1448.png) TODO
+![AIS System Architecture Diagram](./assets/2020-11-24_1448.png) TODO
 
 # 3. BIA Data Collection
 
-The AIP application team collected the information in this BIA.  
+The AIS application team collected the information in this BIA.  
 No client communication was needed; all pertinent information was gathered internally.
 
 ## 3.1 Determine Process and System Criticality
 
 **Step one of the BIA process** - Working with input from users, managers, mission/business process owners, and other internal or external points of contact (POC), identify the specific mission/business processes that depend on or support the information system.
 
-Table 3.1.1 lists the mission/business processes dependent upon AIP for support.
+Table 3.1.1 lists the mission/business processes dependent upon AIS for support.
 
 
 
@@ -113,7 +113,7 @@ Table 3.1.1 lists the mission/business processes dependent upon AIP for support.
 | Mission/Business Process                       | Description                                                                 |
 |------------------------------------------------|-----------------------------------------------------------------------------|
 | Public users can view the AI Body of Knowledge | Public users can view the AI Body of Knowledge                              |
-| Authenticated users can view AI Use Cases      | **Primary use of AIP.** Authenticated users can view AI Use Cases and media |
+| Authenticated users can view AI Use Cases      | **Primary use of AIS.** Authenticated users can view AI Use Cases and media |
 | Content Authors can edit their own content     | Content Authors can edit their own content                                  |
 | Content Editors can edit all content           | Content Editors can edit all content                                        |
 
@@ -136,7 +136,7 @@ The following impact categories represent important areas for consideration in t
 | Content Editors can edit all content           |        | x        |         |
 
 
-The table below summarizes the impact on each mission/business process if AIP were unavailable, based on the following criteria:
+The table below summarizes the impact on each mission/business process if AIS were unavailable, based on the following criteria:
 
 ##### Table 3.2.2 Mission/Business Impact Category
 
@@ -155,7 +155,7 @@ Working directly with mission/business process owners, departmental staff, manag
 * **Recovery Time Objective (RTO).** RTO defines the maximum amount of time that a system resource can remain unavailable before there is an unacceptable impact on other system resources, supported mission/business processes, and the MTD. Determining the information system resource RTO is important for selecting appropriate technologies that are best suited for meeting the MTD.
 * **Recovery Point Objective (RPO).** The RPO represents the point in time, prior to a disruption or system outage, to which mission/business process data must be recovered (given the most recent backup copy of the data) after an outage.
 
-The table below identifies the MTD, RTO, and RPO (as applicable) for the organizational mission/business processes that rely on AIP. Values for MTDs and RPOs are expected to be specific time frames, identified in hourly increments (i.e., 8 hours, 36 hours, 97 hours, etc.).
+The table below identifies the MTD, RTO, and RPO (as applicable) for the organizational mission/business processes that rely on AIS. Values for MTDs and RPOs are expected to be specific time frames, identified in hourly increments (i.e., 8 hours, 36 hours, 97 hours, etc.).
 
 ##### 3.3.1 Table - Estimated Downtime
 
@@ -170,15 +170,15 @@ The estimated downtime objectives mentioned above are performance metrics and ma
 
 ## 3.4 Identify Resource Requirements
 
-The following table identifies the resources that compose AIP including hardware, software, and other resources such as data files.
+The following table identifies the resources that compose AIS including hardware, software, and other resources such as data files.
 
 ###### 3.4.1 Table - System Resource Requirements
 
-Reference the [Table 10-2 Software Assets]() TODO in the AIP LATO SSP.
+Reference the [Table 10-2 Software Assets]() TODO in the AIS LATO SSP.
 
 A complete list of plugins, extensions, and third party libraries 
-can be reviewed under the AIP repository on Github: https://github.com/gsa/ai-experience-sharing-platform   
-AIP uses a 3rd party dependency scanning service called CodeQJ to identify CVEs, Versions, and for 3rd party packages and libraries. 
+can be reviewed under the AIS repository on Github: https://github.com/gsa/ai-experience-sharing-platform   
+AIS uses a 3rd party dependency scanning service called CodeQJ to identify CVEs, Versions, and for 3rd party packages and libraries. 
 Access to which can be granted on a need to know basis.
 
 It is assumed that all identified resources support the mission/business processes 
@@ -186,7 +186,7 @@ identified in Section 3.1 unless otherwise stated.
 
 ## 3.5 Identify Recovery Priorities for System Resources
 
-The table below lists the order of recovery for AIP resources. 
+The table below lists the order of recovery for AIS resources. 
 The table also identifies the expected time for recovering the resource following a "worst case" (complete rebuild/repair or replacement) disruption.
 
 ##### 3.5.1 Table - RTO Priority
