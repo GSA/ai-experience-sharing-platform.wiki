@@ -1,8 +1,8 @@
 # Annually
 
-* Ensure users for each Organization are valid - AIP team sends a list of existing, active users in the system for an Organization to the Organization Manager. The Organization Manager is responsible for notifying the AIP of invalid accounts. Sometimes, separation lists are available, and a separation list communicates staff that are no longer valid.
-* Review and updates the information security architecture [at least annually] to reflect updates in the enterprise architecture. [AIP LATO PL-8 Part b]() TODO (login required 🔐)
-* Review and update AIP' [Privacy Impact Assessment]() TODO in coordination with GSA's Privacy Office. Ensure any new form fields that collect PII have been considered (login required 🔐)
+* Ensure users for each Organization are valid - AIS team sends a list of existing, active users in the system for an Organization to the Organization Manager. The Organization Manager is responsible for notifying the AIS of invalid accounts. Sometimes, separation lists are available, and a separation list communicates staff that are no longer valid.
+* Review and updates the information security architecture [at least annually] to reflect updates in the enterprise architecture. [AIS LATO PL-8 Part b]() TODO (login required 🔐)
+* Review and update AIS' [Privacy Impact Assessment]() TODO in coordination with GSA's Privacy Office. Ensure any new form fields that collect PII have been considered (login required 🔐)
 * The AI Platform PMO reviews the list of auditable application events at least annually during the SSP review process.   If the log 
 criteria needs to change, the PMO will communicate that information to the development vendor to implement any modifications.
 * Update the contingency plan and PMO have completed contingency training.
@@ -24,7 +24,7 @@ criteria needs to change, the PMO will communicate that information to the devel
 * [ ] Update Data Portfolio [program statistics]() reports
 * [ ] Review New Relic reports
 * [ ] Review CodeQL reports
-* [ ] Respond to ISSO-initiated ongoing Nessus and NetSparker scans in the [AIP Scan Review Log]() TODO
+* [ ] Respond to ISSO-initiated ongoing Nessus and NetSparker scans in the [AIS Scan Review Log]() TODO
 
 # Daily
 

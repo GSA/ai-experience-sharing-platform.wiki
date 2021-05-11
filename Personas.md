@@ -1,4 +1,4 @@
-Who is the AI Experience Sharing Platform built for?
+Who is the TTS AI Site built for?
 
 A Persona represents a general category of user, based on the user's behaviors and needs. Often, Personas are "brought-to-life" via real-world examples, pictures, interviews. Generally, Personas are a place to collect and display information related to user needs and how they interact with a system.
 
@@ -6,7 +6,7 @@ A Persona represents a general category of user, based on the user's behaviors a
 ## List of Personas
 
 ### [[System Administrator|Permissions#super-admin]]
-Manages all aspects of AIP, including:
+Manages all aspects of AIS, including:
 * User
   * Inactive Users
 * Content
