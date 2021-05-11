@@ -64,9 +64,9 @@ The entire AIS system should be under configuration management throughout the So
 * The Cloud.gov infrastructure for infrastructure related changes
 * Connections to relevant components managed by GSA IT and Cloud.gov, such as Nessus vulnerability scanners, Firewalls, DNS, OS logging, etc. 
 
-Specifically, the Configuration Items identified for AIS are identified in Table 10-2 of [Section 10.2 of the AIS LATO SSP]() TODO.
+Specifically, the Configuration Items identified for AIS are identified in Table 10-2 of [Section 10.2 of the AIS LATO SSP](https://docs.google.com/document/d/11A2qgMz6qn11dd_NIR0tPoDkF0AYSJDD/edit#) 🔒 .
 
-This CM Plan describes policies and practices for common source control, build automation, automated migration and deployment, test automation, and continuous integration. The workflow for change scoping, requests, testing/approvals, and deployment is described. This is also described in the [SSP in Section 13.4 Configuration Management]().
+This CM Plan describes policies and practices for common source control, build automation, automated migration and deployment, test automation, and continuous integration. The workflow for change scoping, requests, testing/approvals, and deployment is described. This is also described in the [SSP in Section 13.4 Configuration Management](https://docs.google.com/document/d/11A2qgMz6qn11dd_NIR0tPoDkF0AYSJDD/edit#) 🔒 .
 
 All changes must be reflected in GitHub. 
 As an agile team, all development cycles are incremental, there is no final push to production followed by a maintenance phase, as in waterfall style software development.
@@ -92,7 +92,7 @@ we are able to provision and audit the (re-)deployment to servers during routine
 # 4.3 Test Automation
 
 The application provisioning code is run through automated testing using Jest in [Github Actions](https://github.com/features/actions). 
-All tests must pass before code can advance in the development lifecycle (using the develop branch at https://github.com/gsa/ai-experience-sharing-platform which is then automatically deployed TODO to the staging environment. Staging features are verified by the AIS PMO.
+All tests must pass before code can advance in the development lifecycle (using the develop branch at https://github.com/gsa/ai-experience-sharing-platform which is then automatically deployed to the [staging](http://strapi-api-host-staging.app.cloud.gov/) environment. Staging features are verified by the AIS PMO.
 Next, code is merged to the `main` branch and automatically deployed to the Demo environment.
 Then, code is merged to the `main` branch and automatically deployed to the Production environment.
 Code changes may include new features, security fixes, or improvements on existing features, and tests are written as needed for new features in the code or bugs (regression tests).
