@@ -27,6 +27,18 @@
   * count
   * findone
   * find 
+* api-ai-ml-technique
+  * count
+  * findone
+  * find
+* api-benefit
+  * count
+  * findone
+  * find
+* api-ml-goal
+  * count
+  * findone
+  * find
 
 ### Public (Anonymous)
 * api-menu
